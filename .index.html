@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMAD Download Center</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #080d1b;
+  color: white;
+  min-height: 100vh;
+  padding: 25px;
+}
+
+header {
+  text-align: center;
+  padding: 65px 10px 40px;
+}
+
+.logo {
+  font-size: 45px;
+  color: #8195ff;
+}
+
+h1 {
+  font-size: 35px;
+  margin: 15px 0;
+}
+
+h1 span {
+  color: #8295ff;
+}
+
+header p {
+  color: #9ba9c7;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+}
+
+.file-card {
+  background: #151e35;
+  border: 1px solid #293858;
+  border-radius: 20px;
+  padding: 22px;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.file-icon {
+  width: 65px;
+  height: 65px;
+  background: #26375c;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+}
+
+.details {
+  flex: 1;
+}
+
+.details h2 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.details p {
+  color: #9ba9c7;
+  font-size: 13px;
+}
+
+.download {
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  background: linear-gradient(90deg,#536dfe,#965cff);
+  color: white;
+  padding: 17px;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.download:hover {
+  transform: translateY(-3px);
+  opacity: .9;
+}
+
+footer {
+  text-align: center;
+  color: #64728e;
+  margin-top: 50px;
+  font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">⬇</div>
+  <h1>IMAD <span>DOWNLOAD CENTER</span></h1>
+  <p>Your files, one click away.</p>
+</header>
+
+<main class="container">
+
+  <div class="file-card">
+
+    <div class="file-info">
+      <div class="file-icon">📦</div>
+
+      <div class="details">
+        <h2>My Photos</h2>
+        <p>ZIP Archive • 1 Photo</p>
+      </div>
+    </div>
+
+    <a class="download"
+       href="./photos.zip"
+       download="IMAD-Photos.zip">
+       ⬇ DOWNLOAD PHOTOS
+    </a>
+
+  </div>
+
+</main>
+
+<footer>
+  © 2026 IMAD Download Center
+</footer>
+
+</body>
+</html>
